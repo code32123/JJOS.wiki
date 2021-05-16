@@ -1,4 +1,4 @@
 API Documentation
-* Forbidden Variables
+* [Forbidden Variables](https://github.com/code32123/JJOS/wiki/Forbidden-Variables#forbidden-variables)
 * Functions
 * Interrupts
